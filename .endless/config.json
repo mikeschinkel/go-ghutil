@@ -1,0 +1,12 @@
+{
+  "name": "go-ghutil",
+  "label": "Go GitHub Util",
+  "description": "Go Package for GitHub utility functions beyond google/go-github",
+  "language": "go",
+  "status": "active",
+  "identity": "1147b7e11759f96d39914094d1246c766b4de855",
+  "dependencies": [],
+  "documents": {
+    "rules": []
+  }
+}
