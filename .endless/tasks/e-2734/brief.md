@@ -1,0 +1,10 @@
+Objective: a GitHub App minter in go-ghutil that implements go-secrets' minter interface, so a program using go-secrets' broker can mint and revoke GitHub installation tokens without ever exposing them. Split out of go-secrets E-2730's planning, where Mike chose (2026-12-02):
+
+- Q5 B1: the minter lives in go-ghutil and imports go-secrets, implementing its minter interface directly (the database/sql driver pattern). go-secrets stays provider-neutral and never imports go-github. go-ghutil may mint and may import go-secrets; that replaces those two constraints in the dispatch-and-follow task's brief. A release across two repos is wanted, as a use case for Gomion.
+- Q2 C: one mint call takes every capability the operation needs, signs one App JWT, mints one installation token per capability, and discards the JWT: one presence prompt per command.
+- Q3 B: the caller passes each capability's name and permission set; ready-made Trigger (actions:write) and Watch (actions:read) capabilities ship with the minter. Every token is narrowed to the one repo the operation targets.
+- Q6 B: the calls go through google/go-github (as chosen in E-2723's planning). bradleyfalzon/ghinstallation (Apache 2.0) may be read for edge cases, but none of its code is copied, so go-ghutil stays MIT.
+
+Must have (from E-2730's brief): sign the App JWT as RS256 through the signer go-secrets resolves (ssh-agent, always SignatureFlagRsaSha256; non-RSA keys refused) or in-process from a PEM; find the installation with GET repos/{owner}/{repo}/installation; exchange for an installation token; revoke with DELETE installation/token. Static tokens pass through unminted and unrevoked, flagged. A failed revoke is reported, never ignored. Tokens never leave the process: no API returns one; errors redact Authorization and never include token-exchange bodies. Configurable API base URL for GitHub Enterprise Server. cgo-free; go-doterr is a drop-in copy. Tests fake GitHub over HTTP and never touch the network.
+
+Blocked by go-secrets E-2730, which defines the minter interface, credentials and signers this task implements against. Read E-2730's plan and analysis first.
