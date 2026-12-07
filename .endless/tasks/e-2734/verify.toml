@@ -1,0 +1,73 @@
+# ── DO NOT EDIT ─────────────────────────────────────────────────────
+# This suite belongs to E-2734 and records what was true when E-2734
+# landed. Edit it only if you ARE E-2734. If your change breaks a check
+# here, leave it alone — see .endless/tasks/CLAUDE.md.
+schema = 1
+task   = "E-2734"
+
+[[check]]
+name   = "minter tests against a fake GitHub (test module)"
+runner = "gotest"
+dir    = "test"
+paths  = ["./..."]
+
+[[check]]
+name = "builds without cgo or go.work, and vets clean"
+sh   = "GOWORK=off CGO_ENABLED=0 go build ./... && GOWORK=off go vet ./... && cd test && GOWORK=off go vet ./..."
+
+[[check]]
+name   = "requires go-secrets at the v0.1.0 tag and go-github v93"
+sh     = "GOWORK=off go list -m -f '{{.Path}} {{.Version}}' github.com/mikeschinkel/go-secrets github.com/google/go-github/v93"
+equals = "github.com/mikeschinkel/go-secrets v0.1.0\ngithub.com/google/go-github/v93 v93.0.0"
+
+[[check]]
+name   = "root go.mod has no replace directive"
+sh     = "grep -c '^replace' go.mod || true"
+equals = "0"
+
+[[check]]
+name   = "no exported function or method returns a string token or JWT"
+sh     = "grep -nE '^func (\\([^)]*\\) )?[A-Z][A-Za-z]*\\(.*\\) \\(?(token|jwt)[^,)]* string' *.go || true"
+equals = ""
+
+[[check]]
+name   = "no test file outside the test module"
+sh     = "find . -name '*_test.go' -not -path './test/*' -not -path './.endless/*'"
+equals = ""
+
+[[check]]
+name   = "no go.mod requires or replaces go-doterr"
+sh     = "grep -l go-doterr go.mod test/go.mod || true"
+equals = ""
+
+[[check]]
+name   = "doterr.go is go-doterr's copy with package ghutil"
+sh     = "grep -c '^package ghutil$' doterr.go"
+equals = "1"
+
+[[check]]
+name   = "every go.mod says go 1.27.0"
+sh     = "grep -h '^go ' go.mod test/go.mod"
+equals = "go 1.27.0\ngo 1.27.0"
+
+[[check]]
+name     = "release notes exclude Endless's commits"
+sh       = "cat .github/workflows/release.yml"
+contains = "':(exclude).endless'"
+
+[[check]]
+name   = "test workflow runs Go 1.27 with GOWORK off"
+sh     = "grep -c -e \"GO_VERSION: '1.27'\" -e \"GOWORK: 'off'\" .github/workflows/test.yml"
+equals = "2"
+
+[[check]]
+name = "bin and Endless per-checkout files are gitignored"
+sh   = "for p in /bin/ .endless/worktrees/ .endless/tmp/ .endless/logs/ .endless/worktree.json .endless/worktree.lock; do grep -qxF \"$p\" .gitignore || exit 1; done"
+
+[[check]]
+name = "CLAUDE.md imports AGENTS.md"
+sh   = "test -s AGENTS.md && grep -qx '@AGENTS.md' CLAUDE.md"
+
+[[check]]
+name = "README documents the minter's params, capabilities, GHES and narrowing"
+sh   = "for s in client_id app_id 'ghutil.Trigger()' 'ghutil.Watch()' api/v3 ErrTokenTooWide; do grep -qF \"$s\" README.md || exit 1; done"
