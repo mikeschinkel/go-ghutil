@@ -1,0 +1,526 @@
+{
+  "reportFormat": "CTRF",
+  "specVersion": "0.2.0",
+  "results": {
+    "tool": {
+      "name": "endless"
+    },
+    "summary": {
+      "tests": 50,
+      "passed": 50,
+      "failed": 0,
+      "skipped": 0,
+      "pending": 0,
+      "other": 0,
+      "start": 1796635469906,
+      "stop": 1796635473983
+    },
+    "tests": [
+      {
+        "name": "go.mod is tidy without go.work",
+        "status": "passed",
+        "duration": 0,
+        "labels": {
+          "check": "go.mod is tidy without go.work"
+        }
+      },
+      {
+        "name": "go.mod is tidy without go.work (test)",
+        "status": "passed",
+        "duration": 0,
+        "labels": {
+          "check": "go.mod is tidy without go.work (test)"
+        }
+      },
+      {
+        "name": "TestBrokerMintsAndReleasesThroughAppMinter",
+        "status": "passed",
+        "duration": 50,
+        "suite": [
+          "github.com/mikeschinkel/go-ghutil/test"
+        ],
+        "labels": {
+          "check": "minter tests against a fake GitHub (test module)"
+        }
+      },
+      {
+        "name": "TestBrokerRejectsBadParams",
+        "status": "passed",
+        "duration": 0,
+        "suite": [
+          "github.com/mikeschinkel/go-ghutil/test"
+        ],
+        "labels": {
+          "check": "minter tests against a fake GitHub (test module)"
+        }
+      },
+      {
+        "name": "TestProviderAndDefaultBaseURL",
+        "status": "passed",
+        "duration": 0,
+        "suite": [
+          "github.com/mikeschinkel/go-ghutil/test"
+        ],
+        "labels": {
+          "check": "minter tests against a fake GitHub (test module)"
+        }
+      },
+      {
+        "name": "TestValidateProfile/client_id",
+        "status": "passed",
+        "duration": 0,
+        "suite": [
+          "github.com/mikeschinkel/go-ghutil/test"
+        ],
+        "labels": {
+          "check": "minter tests against a fake GitHub (test module)"
+        }
+      },
+      {
+        "name": "TestValidateProfile/app_id",
+        "status": "passed",
+        "duration": 0,
+        "suite": [
+          "github.com/mikeschinkel/go-ghutil/test"
+        ],
+        "labels": {
+          "check": "minter tests against a fake GitHub (test module)"
+        }
+      },
+      {
+        "name": "TestValidateProfile/missing",
+        "status": "passed",
+        "duration": 0,
+        "suite": [
+          "github.com/mikeschinkel/go-ghutil/test"
+        ],
+        "labels": {
+          "check": "minter tests against a fake GitHub (test module)"
+        }
+      },
+      {
+        "name": "TestValidateProfile/empty_object",
+        "status": "passed",
+        "duration": 0,
+        "suite": [
+          "github.com/mikeschinkel/go-ghutil/test"
+        ],
+        "labels": {
+          "check": "minter tests against a fake GitHub (test module)"
+        }
+      },
+      {
+        "name": "TestValidateProfile/both",
+        "status": "passed",
+        "duration": 0,
+        "suite": [
+          "github.com/mikeschinkel/go-ghutil/test"
+        ],
+        "labels": {
+          "check": "minter tests against a fake GitHub (test module)"
+        }
+      },
+      {
+        "name": "TestValidateProfile/unknown_key",
+        "status": "passed",
+        "duration": 0,
+        "suite": [
+          "github.com/mikeschinkel/go-ghutil/test"
+        ],
+        "labels": {
+          "check": "minter tests against a fake GitHub (test module)"
+        }
+      },
+      {
+        "name": "TestValidateProfile/negative_app_id",
+        "status": "passed",
+        "duration": 0,
+        "suite": [
+          "github.com/mikeschinkel/go-ghutil/test"
+        ],
+        "labels": {
+          "check": "minter tests against a fake GitHub (test module)"
+        }
+      },
+      {
+        "name": "TestValidateProfile/trailing_data",
+        "status": "passed",
+        "duration": 0,
+        "suite": [
+          "github.com/mikeschinkel/go-ghutil/test"
+        ],
+        "labels": {
+          "check": "minter tests against a fake GitHub (test module)"
+        }
+      },
+      {
+        "name": "TestValidateProfile/not_an_object",
+        "status": "passed",
+        "duration": 0,
+        "suite": [
+          "github.com/mikeschinkel/go-ghutil/test"
+        ],
+        "labels": {
+          "check": "minter tests against a fake GitHub (test module)"
+        }
+      },
+      {
+        "name": "TestValidateProfile",
+        "status": "passed",
+        "duration": 0,
+        "suite": [
+          "github.com/mikeschinkel/go-ghutil/test"
+        ],
+        "labels": {
+          "check": "minter tests against a fake GitHub (test module)"
+        }
+      },
+      {
+        "name": "TestMintSignsOneJWTAndNarrowsEachToken",
+        "status": "passed",
+        "duration": 40,
+        "suite": [
+          "github.com/mikeschinkel/go-ghutil/test"
+        ],
+        "labels": {
+          "check": "minter tests against a fake GitHub (test module)"
+        }
+      },
+      {
+        "name": "TestMintAcceptsAppID",
+        "status": "passed",
+        "duration": 70,
+        "suite": [
+          "github.com/mikeschinkel/go-ghutil/test"
+        ],
+        "labels": {
+          "check": "minter tests against a fake GitHub (test module)"
+        }
+      },
+      {
+        "name": "TestMintRefusesUnknownPermissionBeforeAnyRequest",
+        "status": "passed",
+        "duration": 100,
+        "suite": [
+          "github.com/mikeschinkel/go-ghutil/test"
+        ],
+        "labels": {
+          "check": "minter tests against a fake GitHub (test module)"
+        }
+      },
+      {
+        "name": "TestMintMapsNotInstalled",
+        "status": "passed",
+        "duration": 70,
+        "suite": [
+          "github.com/mikeschinkel/go-ghutil/test"
+        ],
+        "labels": {
+          "check": "minter tests against a fake GitHub (test module)"
+        }
+      },
+      {
+        "name": "TestMintMapsPermissionDenied",
+        "status": "passed",
+        "duration": 30,
+        "suite": [
+          "github.com/mikeschinkel/go-ghutil/test"
+        ],
+        "labels": {
+          "check": "minter tests against a fake GitHub (test module)"
+        }
+      },
+      {
+        "name": "TestMintRevokesTooWideToken/extra_permission",
+        "status": "passed",
+        "duration": 70,
+        "suite": [
+          "github.com/mikeschinkel/go-ghutil/test"
+        ],
+        "labels": {
+          "check": "minter tests against a fake GitHub (test module)"
+        }
+      },
+      {
+        "name": "TestMintRevokesTooWideToken/higher_level",
+        "status": "passed",
+        "duration": 30,
+        "suite": [
+          "github.com/mikeschinkel/go-ghutil/test"
+        ],
+        "labels": {
+          "check": "minter tests against a fake GitHub (test module)"
+        }
+      },
+      {
+        "name": "TestMintRevokesTooWideToken/permissions_not_echoed",
+        "status": "passed",
+        "duration": 40,
+        "suite": [
+          "github.com/mikeschinkel/go-ghutil/test"
+        ],
+        "labels": {
+          "check": "minter tests against a fake GitHub (test module)"
+        }
+      },
+      {
+        "name": "TestMintRevokesTooWideToken/extra_repository",
+        "status": "passed",
+        "duration": 40,
+        "suite": [
+          "github.com/mikeschinkel/go-ghutil/test"
+        ],
+        "labels": {
+          "check": "minter tests against a fake GitHub (test module)"
+        }
+      },
+      {
+        "name": "TestMintRevokesTooWideToken/no_repositories",
+        "status": "passed",
+        "duration": 20,
+        "suite": [
+          "github.com/mikeschinkel/go-ghutil/test"
+        ],
+        "labels": {
+          "check": "minter tests against a fake GitHub (test module)"
+        }
+      },
+      {
+        "name": "TestMintRevokesTooWideToken/different_repository",
+        "status": "passed",
+        "duration": 20,
+        "suite": [
+          "github.com/mikeschinkel/go-ghutil/test"
+        ],
+        "labels": {
+          "check": "minter tests against a fake GitHub (test module)"
+        }
+      },
+      {
+        "name": "TestMintRevokesTooWideToken/metadata_read_is_tolerated",
+        "status": "passed",
+        "duration": 70,
+        "suite": [
+          "github.com/mikeschinkel/go-ghutil/test"
+        ],
+        "labels": {
+          "check": "minter tests against a fake GitHub (test module)"
+        }
+      },
+      {
+        "name": "TestMintRevokesTooWideToken/narrower_is_accepted",
+        "status": "passed",
+        "duration": 30,
+        "suite": [
+          "github.com/mikeschinkel/go-ghutil/test"
+        ],
+        "labels": {
+          "check": "minter tests against a fake GitHub (test module)"
+        }
+      },
+      {
+        "name": "TestMintRevokesTooWideToken",
+        "status": "passed",
+        "duration": 320,
+        "suite": [
+          "github.com/mikeschinkel/go-ghutil/test"
+        ],
+        "labels": {
+          "check": "minter tests against a fake GitHub (test module)"
+        }
+      },
+      {
+        "name": "TestMintReturnsMintedOnPartialFailure",
+        "status": "passed",
+        "duration": 50,
+        "suite": [
+          "github.com/mikeschinkel/go-ghutil/test"
+        ],
+        "labels": {
+          "check": "minter tests against a fake GitHub (test module)"
+        }
+      },
+      {
+        "name": "TestJWTNeverLeavesAPIHost",
+        "status": "passed",
+        "duration": 10,
+        "suite": [
+          "github.com/mikeschinkel/go-ghutil/test"
+        ],
+        "labels": {
+          "check": "minter tests against a fake GitHub (test module)"
+        }
+      },
+      {
+        "name": "TestEnterpriseBaseURLUsedAsGiven",
+        "status": "passed",
+        "duration": 80,
+        "suite": [
+          "github.com/mikeschinkel/go-ghutil/test"
+        ],
+        "labels": {
+          "check": "minter tests against a fake GitHub (test module)"
+        }
+      },
+      {
+        "name": "TestRevoke/204_through_the_broker's_client_as_the_token",
+        "status": "passed",
+        "duration": 90,
+        "suite": [
+          "github.com/mikeschinkel/go-ghutil/test"
+        ],
+        "labels": {
+          "check": "minter tests against a fake GitHub (test module)"
+        }
+      },
+      {
+        "name": "TestRevoke/failure_is_reported",
+        "status": "passed",
+        "duration": 60,
+        "suite": [
+          "github.com/mikeschinkel/go-ghutil/test"
+        ],
+        "labels": {
+          "check": "minter tests against a fake GitHub (test module)"
+        }
+      },
+      {
+        "name": "TestRevoke/a_success_status_other_than_204_is_an_error",
+        "status": "passed",
+        "duration": 80,
+        "suite": [
+          "github.com/mikeschinkel/go-ghutil/test"
+        ],
+        "labels": {
+          "check": "minter tests against a fake GitHub (test module)"
+        }
+      },
+      {
+        "name": "TestRevoke",
+        "status": "passed",
+        "duration": 220,
+        "suite": [
+          "github.com/mikeschinkel/go-ghutil/test"
+        ],
+        "labels": {
+          "check": "minter tests against a fake GitHub (test module)"
+        }
+      },
+      {
+        "name": "TestCapabilities",
+        "status": "passed",
+        "duration": 0,
+        "suite": [
+          "github.com/mikeschinkel/go-ghutil/test"
+        ],
+        "labels": {
+          "check": "minter tests against a fake GitHub (test module)"
+        }
+      },
+      {
+        "name": "builds without cgo or go.work, and vets clean",
+        "status": "passed",
+        "duration": 2639,
+        "labels": {
+          "check": "builds without cgo or go.work, and vets clean"
+        }
+      },
+      {
+        "name": "requires go-secrets at the v0.1.0 tag and go-github v93",
+        "status": "passed",
+        "duration": 20,
+        "labels": {
+          "check": "requires go-secrets at the v0.1.0 tag and go-github v93"
+        }
+      },
+      {
+        "name": "root go.mod has no replace directive",
+        "status": "passed",
+        "duration": 15,
+        "labels": {
+          "check": "root go.mod has no replace directive"
+        }
+      },
+      {
+        "name": "no exported function or method returns a string token or JWT",
+        "status": "passed",
+        "duration": 6,
+        "labels": {
+          "check": "no exported function or method returns a string token or JWT"
+        }
+      },
+      {
+        "name": "no test file outside the test module",
+        "status": "passed",
+        "duration": 21,
+        "labels": {
+          "check": "no test file outside the test module"
+        }
+      },
+      {
+        "name": "no go.mod requires or replaces go-doterr",
+        "status": "passed",
+        "duration": 9,
+        "labels": {
+          "check": "no go.mod requires or replaces go-doterr"
+        }
+      },
+      {
+        "name": "doterr.go is go-doterr's copy with package ghutil",
+        "status": "passed",
+        "duration": 7,
+        "labels": {
+          "check": "doterr.go is go-doterr's copy with package ghutil"
+        }
+      },
+      {
+        "name": "every go.mod says go 1.27.0",
+        "status": "passed",
+        "duration": 4,
+        "labels": {
+          "check": "every go.mod says go 1.27.0"
+        }
+      },
+      {
+        "name": "release notes exclude Endless's commits",
+        "status": "passed",
+        "duration": 7,
+        "labels": {
+          "check": "release notes exclude Endless's commits"
+        }
+      },
+      {
+        "name": "test workflow runs Go 1.27 with GOWORK off",
+        "status": "passed",
+        "duration": 10,
+        "labels": {
+          "check": "test workflow runs Go 1.27 with GOWORK off"
+        }
+      },
+      {
+        "name": "bin and Endless per-checkout files are gitignored",
+        "status": "passed",
+        "duration": 17,
+        "labels": {
+          "check": "bin and Endless per-checkout files are gitignored"
+        }
+      },
+      {
+        "name": "CLAUDE.md imports AGENTS.md",
+        "status": "passed",
+        "duration": 8,
+        "labels": {
+          "check": "CLAUDE.md imports AGENTS.md"
+        }
+      },
+      {
+        "name": "README documents the minter's params, capabilities, GHES and narrowing",
+        "status": "passed",
+        "duration": 13,
+        "labels": {
+          "check": "README documents the minter's params, capabilities, GHES and narrowing"
+        }
+      }
+    ]
+  }
+}
